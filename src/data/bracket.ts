@@ -1111,8 +1111,8 @@ export const GRUPOS: GruposProps = {
       awayId: "mex",
       flagCode1: "IR",
       flagCode2: "NZ",
-      homeScore: null,
-      awayScore: null,
+      homeScore: 2,
+      awayScore: 2,
       winnerId: "bra",
     },
     {
