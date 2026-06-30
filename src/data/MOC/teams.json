@@ -8,7 +8,8 @@
       "fifa_code": "MEX",
       "iso2": "MX",
       "groups": "A",
-      "id": "1"
+      "id": "1",
+      "name_pt": "México"
     },
     {
       "_id": "679c9c6b5749c4077500ea02",
@@ -18,7 +19,8 @@
       "fifa_code": "RSA",
       "iso2": "ZA",
       "groups": "A",
-      "id": "2"
+      "id": "2",
+      "name_pt": "África do Sul"
     },
     {
       "_id": "679c9c6b5749c4077500ea03",
@@ -28,7 +30,8 @@
       "fifa_code": "KOR",
       "iso2": "KR",
       "groups": "A",
-      "id": "3"
+      "id": "3",
+      "name_pt": "Coreia do Sul"
     },
     {
       "_id": "679c9c6b5749c4077500ea04",
@@ -38,7 +41,8 @@
       "fifa_code": "CZE",
       "iso2": "CZ",
       "groups": "A",
-      "id": "4"
+      "id": "4",
+      "name_pt": "República Tcheca"
     },
     {
       "_id": "679c9c6b5749c4077500ea05",
@@ -48,7 +52,8 @@
       "fifa_code": "CAN",
       "iso2": "CA",
       "groups": "B",
-      "id": "5"
+      "id": "5",
+      "name_pt": "Canadá"
     },
     {
       "_id": "679c9c6b5749c4077500ea06",
@@ -58,7 +63,8 @@
       "fifa_code": "BIH",
       "iso2": "BA",
       "groups": "B",
-      "id": "6"
+      "id": "6",
+      "name_pt": "Bósnia e Herzegovina"
     },
     {
       "_id": "679c9c6b5749c4077500ea07",
@@ -68,7 +74,8 @@
       "fifa_code": "QAT",
       "iso2": "QA",
       "groups": "B",
-      "id": "7"
+      "id": "7",
+      "name_pt": "Catar"
     },
     {
       "_id": "679c9c6b5749c4077500ea08",
@@ -78,7 +85,8 @@
       "fifa_code": "SUI",
       "iso2": "CH",
       "groups": "B",
-      "id": "8"
+      "id": "8",
+      "name_pt": "Suíça"
     },
     {
       "_id": "679c9c6b5749c4077500ea09",
@@ -88,7 +96,8 @@
       "fifa_code": "BRA",
       "iso2": "BR",
       "groups": "C",
-      "id": "9"
+      "id": "9",
+      "name_pt": "Brasil"
     },
     {
       "_id": "679c9c6b5749c4077500ea10",
@@ -98,7 +107,8 @@
       "fifa_code": "MAR",
       "iso2": "MA",
       "groups": "C",
-      "id": "10"
+      "id": "10",
+      "name_pt": "Marrocos"
     },
     {
       "_id": "679c9c6b5749c4077500ea11",
@@ -108,7 +118,8 @@
       "fifa_code": "HAI",
       "iso2": "HT",
       "groups": "C",
-      "id": "11"
+      "id": "11",
+      "name_pt": "Haiti"
     },
     {
       "_id": "679c9c6b5749c4077500ea12",
@@ -118,7 +129,8 @@
       "fifa_code": "SCO",
       "iso2": "SCO",
       "groups": "C",
-      "id": "12"
+      "id": "12",
+      "name_pt": "Escócia"
     },
     {
       "_id": "679c9c6b5749c4077500ea13",
@@ -128,7 +140,8 @@
       "fifa_code": "USA",
       "iso2": "US",
       "groups": "D",
-      "id": "13"
+      "id": "13",
+      "name_pt": "Estados Unidos"
     },
     {
       "_id": "679c9c6b5749c4077500ea14",
@@ -138,7 +151,8 @@
       "fifa_code": "PAR",
       "iso2": "PY",
       "groups": "D",
-      "id": "14"
+      "id": "14",
+      "name_pt": "Paraguai"
     },
     {
       "_id": "679c9c6b5749c4077500ea15",
@@ -148,7 +162,8 @@
       "fifa_code": "AUS",
       "iso2": "AU",
       "groups": "D",
-      "id": "15"
+      "id": "15",
+      "name_pt": "Austrália"
     },
     {
       "_id": "679c9c6b5749c4077500ea16",
@@ -158,7 +173,8 @@
       "fifa_code": "TUR",
       "iso2": "TR",
       "groups": "D",
-      "id": "16"
+      "id": "16",
+      "name_pt": "Turquia"
     },
     {
       "_id": "679c9c6b5749c4077500ea17",
@@ -168,7 +184,8 @@
       "fifa_code": "GER",
       "iso2": "DE",
       "groups": "E",
-      "id": "17"
+      "id": "17",
+      "name_pt": "Alemanha"
     },
     {
       "_id": "679c9c6b5749c4077500ea18",
@@ -178,7 +195,8 @@
       "fifa_code": "CUW",
       "iso2": "CW",
       "groups": "E",
-      "id": "18"
+      "id": "18",
+      "name_pt": "Curaçao"
     },
     {
       "_id": "679c9c6b5749c4077500ea19",
@@ -188,7 +206,8 @@
       "fifa_code": "CIV",
       "iso2": "CI",
       "groups": "E",
-      "id": "19"
+      "id": "19",
+      "name_pt": "Costa do Marfim"
     },
     {
       "_id": "679c9c6b5749c4077500ea20",
@@ -198,7 +217,8 @@
       "fifa_code": "ECU",
       "iso2": "EC",
       "groups": "E",
-      "id": "20"
+      "id": "20",
+      "name_pt": "Equador"
     },
     {
       "_id": "679c9c6b5749c4077500ea21",
@@ -208,7 +228,8 @@
       "fifa_code": "NED",
       "iso2": "NL",
       "groups": "F",
-      "id": "21"
+      "id": "21",
+      "name_pt": "Holanda"
     },
     {
       "_id": "679c9c6b5749c4077500ea22",
@@ -218,7 +239,8 @@
       "fifa_code": "JPN",
       "iso2": "JP",
       "groups": "F",
-      "id": "22"
+      "id": "22",
+      "name_pt": "Japão"
     },
     {
       "_id": "679c9c6b5749c4077500ea23",
@@ -228,7 +250,8 @@
       "fifa_code": "SWE",
       "iso2": "SE",
       "groups": "F",
-      "id": "23"
+      "id": "23",
+      "name_pt": "Suécia"
     },
     {
       "_id": "679c9c6b5749c4077500ea24",
@@ -238,7 +261,8 @@
       "fifa_code": "TUN",
       "iso2": "TN",
       "groups": "F",
-      "id": "24"
+      "id": "24",
+      "name_pt": "Tunísia"
     },
     {
       "_id": "679c9c6b5749c4077500ea25",
@@ -248,7 +272,8 @@
       "fifa_code": "BEL",
       "iso2": "BE",
       "groups": "G",
-      "id": "25"
+      "id": "25",
+      "name_pt": "Bélgica"
     },
     {
       "_id": "679c9c6b5749c4077500ea26",
@@ -258,7 +283,8 @@
       "fifa_code": "EGY",
       "iso2": "EG",
       "groups": "G",
-      "id": "26"
+      "id": "26",
+      "name_pt": "Egito"
     },
     {
       "_id": "679c9c6b5749c4077500ea27",
@@ -268,7 +294,8 @@
       "fifa_code": "IRN",
       "iso2": "IR",
       "groups": "G",
-      "id": "27"
+      "id": "27",
+      "name_pt": "Irã"
     },
     {
       "_id": "679c9c6b5749c4077500ea28",
@@ -278,7 +305,8 @@
       "fifa_code": "NZL",
       "iso2": "NZ",
       "groups": "G",
-      "id": "28"
+      "id": "28",
+      "name_pt": "Nova Zelândia"
     },
     {
       "_id": "679c9c6b5749c4077500ea29",
@@ -288,7 +316,8 @@
       "fifa_code": "ESP",
       "iso2": "ES",
       "groups": "H",
-      "id": "29"
+      "id": "29",
+      "name_pt": "Espanha"
     },
     {
       "_id": "679c9c6b5749c4077500ea30",
@@ -298,7 +327,8 @@
       "fifa_code": "CPV",
       "iso2": "CV",
       "groups": "H",
-      "id": "30"
+      "id": "30",
+      "name_pt": "Cabo Verde"
     },
     {
       "_id": "679c9c6b5749c4077500ea31",
@@ -308,7 +338,8 @@
       "fifa_code": "KSA",
       "iso2": "SA",
       "groups": "H",
-      "id": "31"
+      "id": "31",
+      "name_pt": "Arábia Saudita"
     },
     {
       "_id": "679c9c6b5749c4077500ea32",
@@ -318,7 +349,8 @@
       "fifa_code": "URU",
       "iso2": "UY",
       "groups": "H",
-      "id": "32"
+      "id": "32",
+      "name_pt": "Uruguai"
     },
     {
       "_id": "679c9c6b5749c4077500ea33",
@@ -328,7 +360,8 @@
       "fifa_code": "FRA",
       "iso2": "FR",
       "groups": "I",
-      "id": "33"
+      "id": "33",
+      "name_pt": "França"
     },
     {
       "_id": "679c9c6b5749c4077500ea34",
@@ -338,7 +371,8 @@
       "fifa_code": "SEN",
       "iso2": "SN",
       "groups": "I",
-      "id": "34"
+      "id": "34",
+      "name_pt": "Senegal"
     },
     {
       "_id": "679c9c6b5749c4077500ea35",
@@ -348,7 +382,8 @@
       "fifa_code": "IRQ",
       "iso2": "IQ",
       "groups": "I",
-      "id": "35"
+      "id": "35",
+      "name_pt": "Iraque"
     },
     {
       "_id": "679c9c6b5749c4077500ea36",
@@ -358,7 +393,8 @@
       "fifa_code": "NOR",
       "iso2": "NO",
       "groups": "I",
-      "id": "36"
+      "id": "36",
+      "name_pt": "Noruega"
     },
     {
       "_id": "679c9c6b5749c4077500ea37",
@@ -368,7 +404,8 @@
       "fifa_code": "ARG",
       "iso2": "AR",
       "groups": "J",
-      "id": "37"
+      "id": "37",
+      "name_pt": "Argentina"
     },
     {
       "_id": "679c9c6b5749c4077500ea38",
@@ -378,7 +415,8 @@
       "fifa_code": "ALG",
       "iso2": "DZ",
       "groups": "J",
-      "id": "38"
+      "id": "38",
+      "name_pt": "Argélia"
     },
     {
       "_id": "679c9c6b5749c4077500ea39",
@@ -388,7 +426,8 @@
       "fifa_code": "AUT",
       "iso2": "AT",
       "groups": "J",
-      "id": "39"
+      "id": "39",
+      "name_pt": "Áustria"
     },
     {
       "_id": "679c9c6b5749c4077500ea40",
@@ -398,7 +437,8 @@
       "fifa_code": "JOR",
       "iso2": "JO",
       "groups": "J",
-      "id": "40"
+      "id": "40",
+      "name_pt": "Jordânia"
     },
     {
       "_id": "679c9c6b5749c4077500ea41",
@@ -408,7 +448,8 @@
       "fifa_code": "POR",
       "iso2": "PT",
       "groups": "K",
-      "id": "41"
+      "id": "41",
+      "name_pt": "Portugal"
     },
     {
       "_id": "679c9c6b5749c4077500ea42",
@@ -418,7 +459,8 @@
       "fifa_code": "COD",
       "iso2": "CD",
       "groups": "K",
-      "id": "42"
+      "id": "42",
+      "name_pt": "República Democrática do Congo"
     },
     {
       "_id": "679c9c6b5749c4077500ea43",
@@ -428,7 +470,8 @@
       "fifa_code": "UZB",
       "iso2": "UZ",
       "groups": "K",
-      "id": "43"
+      "id": "43",
+      "name_pt": "Uzbequistão"
     },
     {
       "_id": "679c9c6b5749c4077500ea44",
@@ -438,7 +481,8 @@
       "fifa_code": "COL",
       "iso2": "CO",
       "groups": "K",
-      "id": "44"
+      "id": "44",
+      "name_pt": "Colômbia"
     },
     {
       "_id": "679c9c6b5749c4077500ea45",
@@ -446,9 +490,10 @@
       "name_fa": "انگلستان",
       "flag": "https://flagcdn.com/w80/gb-eng.png",
       "fifa_code": "ENG",
-      "iso2": "ENG",
+      "iso2": "GB-ENG",
       "groups": "L",
-      "id": "45"
+      "id": "45",
+      "name_pt": "Inglaterra"
     },
     {
       "_id": "679c9c6b5749c4077500ea46",
@@ -458,7 +503,8 @@
       "fifa_code": "CRO",
       "iso2": "HR",
       "groups": "L",
-      "id": "46"
+      "id": "46",
+      "name_pt": "Croácia"
     },
     {
       "_id": "679c9c6b5749c4077500ea47",
@@ -468,7 +514,8 @@
       "fifa_code": "GHA",
       "iso2": "GH",
       "groups": "L",
-      "id": "47"
+      "id": "47",
+      "name_pt": "Gana"
     },
     {
       "_id": "679c9c6b5749c4077500ea48",
@@ -478,7 +525,8 @@
       "fifa_code": "PAN",
       "iso2": "PA",
       "groups": "L",
-      "id": "48"
+      "id": "48",
+      "name_pt": "Panamá"
     }
   ]
 }

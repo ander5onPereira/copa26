@@ -1,4 +1,5 @@
 import { countries2 } from "./countries2";
+import teamsData from "./MOC/teams.json";
 
 export interface Player {
   name: string;
@@ -748,4 +749,8 @@ export const countries: Country[] = [
 
 export const getCountry = (slug: string) => countries2.find((c) => c.slug === slug);
 export const getCountryById = (id: string) => countries2.find((c) => c.id === id);
+export const getCountryByFlagCode = (flagCode: string) =>
+  countries2.find((c) => c.flagCode.toLowerCase() === flagCode.toLowerCase());
+export const getCountryNameByIso2 = (iso2: string) =>
+  teamsData.teams.find((team) => team.iso2.toLowerCase() === iso2.toLowerCase())?.name_pt;
 export const getFlagUrl = flagUrl;

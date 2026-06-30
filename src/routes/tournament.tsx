@@ -22,7 +22,7 @@ export default function Tournament() {
           Árvore do <span className="text-gradient-brasil">Torneio</span>
         </h1>
         <p className="text-muted-foreground mt-3 max-w-xl mx-auto">
-          Acompanhe a jornada de cada seleção das oitavas até a grande final.
+          Acompanhe a jornada de cada seleção da fase de 16 avos até a grande final.
         </p>
       </motion.div>
 
@@ -30,10 +30,10 @@ export default function Tournament() {
       <div className="overflow-x-auto pb-6">
         <div
           className="min-w-300 grid gap-4"
-          style={{ gridTemplateColumns: "repeat(4, minmax(0, 1fr))" }}
+          style={{ gridTemplateColumns: "repeat(5, minmax(0, 1fr))" }}
         >
           {phases
-            .filter((p) => p !== "GRUPOS" && p !== "R32")
+            .filter((p) => p !== "GRUPOS")
             .map((p) => (
               <div key={p} className="space-y-3">
                 <div className="text-center mb-3">
@@ -43,13 +43,15 @@ export default function Tournament() {
                 </div>
                 <div
                   className={`flex flex-col ${
-                    p === "R16"
-                      ? "gap-3"
-                      : p === "QF"
-                        ? "gap-16 pt-8"
-                        : p === "SF"
-                          ? "gap-40 pt-20"
-                          : "pt-44"
+                    p === "R32"
+                      ? "gap-2"
+                      : p === "R16"
+                        ? "gap-3"
+                        : p === "QF"
+                          ? "gap-16 pt-8"
+                          : p === "SF"
+                            ? "gap-40 pt-20"
+                            : "pt-44"
                   }`}
                 >
                   {matchesByPhase(p).map((m, i) => (
