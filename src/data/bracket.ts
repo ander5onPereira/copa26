@@ -177,8 +177,8 @@ export const R32: Match[] = [
     city: "Santa Clara",
     homeId: "ger",
     awayId: "bel",
-    homeScore: null,
-    awayScore: null,
+    homeScore: 2,
+    awayScore: 0,
     winnerId: "ger",
     flagCode1: "US", // Estados unidos
     flagCode2: "BA", // Bosnia
@@ -193,8 +193,8 @@ export const R32: Match[] = [
     city: "Seattle",
     homeId: "ned",
     awayId: "can",
-    homeScore: null,
-    awayScore: null,
+    homeScore: 3,
+    awayScore: 2,
     flagCode1: "BE", // Belgica
     flagCode2: "SN", // Senegal
     winnerId: "ned",
@@ -259,8 +259,8 @@ export const R32: Match[] = [
     city: "Atlanta",
     homeId: "ger",
     awayId: "ned",
-    homeScore: null,
-    awayScore: null,
+    homeScore: 2,
+    awayScore: 1,
     winnerId: "ned",
     flagCode1: "GB-ENG", // Inglaterra
     flagCode2: "CD", // RD Congo
@@ -379,8 +379,8 @@ export const R16: Match[] = [
     city: "Dallas",
     homeId: "bra",
     awayId: "mex",
-    flagCode1: "",
-    flagCode2: "",
+    flagCode1: "MX", // Mexico
+    flagCode2: "GB-ENG", // Inglaterra
     homeScore: null,
     awayScore: null,
     winnerId: "bra",
@@ -395,8 +395,8 @@ export const R16: Match[] = [
     city: "Seattle",
     homeId: "bra",
     awayId: "mex",
-    flagCode1: "",
-    flagCode2: "",
+    flagCode1: "US",
+    flagCode2: "BE",
     homeScore: null,
     awayScore: null,
     winnerId: "bra",
